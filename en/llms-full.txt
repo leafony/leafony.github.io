@@ -12735,15 +12735,15 @@ These settings apply to Clarity. For Google Analytics settings, see the section 
 
 ## Information collected through the question form
 
-We use your email address, question, tried steps, hardware and development environment, publication preference, and consent record to review and answer questions and improve support. Submissions are stored on an access-restricted server and are not published automatically. We retain them only for as long as needed for handling and administration.
+We use your email address, question, tried steps, hardware and development environment, and consent record to review and answer questions and improve support. Submissions are stored on an access-restricted server and are not published automatically. We retain them only for as long as needed for handling and administration.
 
-Even with publication permission, we remove email addresses and personal or confidential information before staff review and edit the question and answer for publication. Questions marked for private replies only are not published.
+Based on the questions we receive, we may publish a generalized question and answer in the [FAQ](https://docs.leafony.com/en/questions/). Even then, we do not include names, email addresses, company names, or other information that identifies a person or organization, or confidential information. We never publish a submitted message as it is. Questions sent before November 29, 2026 with "private replies only" selected in the publication field are not published, as chosen.
 
-To handle your question, we share its title, text, reply email address, hardware and development environment, tried steps, reference number, and publication preference in a private Slack channel accessible only to support staff. Sharing within the support team is separate from permission to publish in the public Q&A. Questions marked for private replies only are still shared with support staff, but are not published publicly. For questions submitted under the earlier notice that excluded text and contact details from Slack, we keep that handling unchanged.
+To handle your question, we share its title, text, reply email address, hardware and development environment, tried steps, and reference number in a private Slack channel accessible only to support staff. For questions submitted under the earlier notice that excluded text and contact details from Slack, we keep that handling unchanged.
 
 We use Cloudflare Turnstile to prevent spam; Cloudflare processes browser and connection information. See [Cloudflare’s privacy policy](https://www.cloudflare.com/privacypolicy/). The intake service does not store raw IP addresses; it uses short-lived derived values for submission rate limits. Google Analytics and Clarity do not load on the question form.
 
-For deletion or changes to published content, contact [Leafony Shop (Japanese)](https://shop.leafony.com/pages/contact-us) with your reference number.
+To delete your submission, or to remove or correct published content, contact us through the [contact form](https://docs.leafony.com/en/questions/ask/) with your reference number.
 
 ---
 
@@ -13013,7 +13013,7 @@ These details help us review your request faster:
 - The expected quantity and schedule
 - The leaf models and configuration used in your prototype, if any
 
-For publication in the public Q&A, choose "No". Only the support team reads your request.
+Only the support team reads your request, and it is never published.
 
 ---
 
