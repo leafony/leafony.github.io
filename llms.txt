@@ -8,7 +8,7 @@
 
 ## Leafonyを知る・選ぶ
 
-- [Leafonyとは｜超小型・低消費電力のIoT開発プラットフォーム](https://docs.leafony.com/overview/): 小さな基板を組み合わせてIoT機器を試作できるLeafonyの概要。センサ・無線通信・表示の活用例と、キット選びから開発環境、サンプルアプリまでの始め方を紹介します。
+- [Leafonyとは](https://docs.leafony.com/overview/): 小さな基板を組み合わせてIoT機器を試作できるLeafonyの概要。センサ・無線通信・表示の活用例と、キット選びから開発環境、サンプルアプリまでの始め方を紹介します。
 - [キット・製品一覧](https://docs.leafony.com/products/): Leafonyのキット・単品リーフ・アクセサリを選び、技術資料とショップを確認できます。
 - [Basic Kit](https://docs.leafony.com/products/basic/)
 - [Basic Kit 2｜AVR・STM32で作るBLEセンサ](https://docs.leafony.com/products/basic2/): 温湿度・照度・加速度を測り、BLEで送信できるLeafony Basic Kit 2。AVRとSTM32のマイコン、センサ、電源などの内容物と、購入後に試せるデモ・開発手順を紹介します。

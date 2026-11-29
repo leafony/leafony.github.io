@@ -14614,54 +14614,31 @@ Leafonyドキュメントの更新情報、公開された設計情報、サポ�
 
 ---
 
-# Leafonyとは｜超小型・低消費電力のIoT開発プラットフォーム
+# Leafonyとは
 
 URL: https://docs.leafony.com/overview/
 
 小さな基板を組み合わせてIoT機器を試作できるLeafonyの概要。センサ・無線通信・表示の活用例と、キット選びから開発環境、サンプルアプリまでの始め方を紹介します。
 
-## Leafonyとは
 Leafony（リーフォニー）は、小さな基板「リーフ」を重ねて、センサや無線通信を使う機器を試作できるIoT開発プラットフォームです。必要な機能を選び、温湿度の計測、データの送信、画面や音での通知などを試せます。
 
 現在、Leafonyの製造・販売は[ミットディア株式会社](https://mitdir.jp/)が行っています。製品は[Leafonyショップ](https://shop.leafony.com/)で購入できます。
 
-### リーフを組み合わせる仕組み
+## リーフを組み合わせる仕組み
 
 センサ・通信・表示などのリーフを、制御用のマイコンと電源に組み合わせて使います。電源や端子、プログラムの対応は構成に合わせて確認します。電池での動作時間も、構成とプログラムによって変わります。
 
 [リーフの組み合わせ・電源の選び方を見る](https://docs.leafony.com/guides/combining-leaves/)
 
-### 利用シーン
+## 利用シーン
 
-温度・湿度を測り、セルラー通信でスプレッドシートに記録します。
-
-センサ・通信・表示のリーフを選び、専用基板を作る前に必要な機能を試します。
-
-キットとサンプルコードで、センサの測定値を表示したり、無線で送ったりします。
+## 動画で見る
 
 ## はじめてみよう
 
-- これから購入する：[キットを選ぶ](https://docs.leafony.com/products/)
-- キットが手元にある：[出荷時のデモを動かす](https://docs.leafony.com/getting-started/)
-- 自分のプログラムを動かす：[開発環境を準備する](https://docs.leafony.com/environment/)
-- 作りたいものの例を探す：[サンプルアプリを見る](https://docs.leafony.com/examples/)
+使い方で困ったときは、[よくある質問](https://docs.leafony.com/questions/)を確認し、解決しない場合は[お問い合わせフォーム](https://docs.leafony.com/questions/ask/)から相談できます。製品化や量産のご相談も、同じフォームで受け付けています。
 
-使い方で困ったときは、[よくある質問](https://docs.leafony.com/questions/)を確認し、解決しない場合は[質問フォーム](https://docs.leafony.com/questions/ask/)から相談できます。
-
-## 紹介資料
-
-リーフの構成を1枚で確認できます。
-
-- [Leafonyの紹介チラシ（A4・PDF）](https://docs.leafony.com/downloads/leafony-overview-a4-ja.pdf)
-- [チラシを画像で見る](https://docs.leafony.com/downloads/leafony-overview-a4-ja.png)
-
-### 活用事例を読む
-
-MCPCの[ナノコンハンドブック 第7版（2026年5月発行・PDF）](https://www.mcpc-jp.org/pdf/nanoconhandbook7han_20260501.pdf)では、Leafonyの紹介やコンテストの受賞作品を読めます。
-
-### メディア掲載・紹介記事
-
-Leafonyおよびトリリオンノード研究会の取り組みを紹介した記事を、[Leafony Shopの掲載記事一覧](https://shop.leafony.com/pages/media)にまとめています。
+## もっと知る
 
 ## 開発の背景
 
@@ -14672,8 +14649,6 @@ Leafonyは、NEDO（新エネルギー・産業技術総合開発機構）の研
 名前は「Leaf」と「Symphony」を組み合わせた造語です。個々のリーフが調和し、新しい価値を生み出すという願いが込められています。
 
 [トリリオンノード研究会](https://trillion-node.org/)では、Leafonyの技術や応用について情報交換を行っています。現在の事業体制については、[運営会社変更のお知らせ（Leafonyショップ）](https://shop.leafony.com/blogs/news/260307)をご覧ください。
-
-[ライセンス・商標について](https://docs.leafony.com/license/)
 
 ---
 

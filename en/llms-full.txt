@@ -12411,55 +12411,31 @@ For choosing a measurement location, connecting AX05B and a current meter, and c
 
 ---
 
-# About Leafony: A Compact, Low-Power IoT Development Platform
+# About Leafony
 
 URL: https://docs.leafony.com/en/overview/
 
 Build IoT prototypes with small sensor, wireless and display boards. Learn about Leafony, choose a kit, set up development tools and try sample applications.
 
-## What is Leafony?
-
 Leafony is an IoT development platform for prototyping devices by stacking small circuit boards called leaves. Choose the functions you need to measure temperature and humidity, send data, or provide display and sound output.
 
-Leafony is currently manufactured and sold by [mitdir Inc.](https://mitdir.jp/). Products are available from the [Leafony Shop](https://shop.leafony.com/).
+Leafony is currently manufactured and sold by [mitdir Inc.](https://mitdir.jp/), and products are available from the [Leafony Shop](https://shop.leafony.com/).
 
-### How leaves work together
+## How leaves work together
 
 Combine sensor, communication and display leaves with an [MCU (microcontroller)](https://docs.leafony.com/en/terms/#mcu) and a power supply. Check that the power, pins and software support your chosen setup. Battery runtime also depends on the leaves and program you use.
 
 [Learn how to combine leaves and choose a power supply](https://docs.leafony.com/en/guides/combining-leaves/)
 
-### Use cases
+## Use cases
 
-Measure temperature and humidity, then send the readings to a spreadsheet over a cellular network.
-
-Choose sensor, communication and display leaves to test the functions you need before designing a custom board.
-
-Use a kit and sample code to display sensor readings or send them wirelessly.
+## Watch the video
 
 ## Get started
 
-- Before buying: [Choose a kit](https://docs.leafony.com/en/products/)
-- Already have a kit: [Run the preinstalled demo](https://docs.leafony.com/en/getting-started/)
-- Ready to run your own program: [Set up your development environment](https://docs.leafony.com/en/environment/)
-- Looking for something to build: [Explore sample applications](https://docs.leafony.com/en/examples/)
+If you need help, check the [FAQ](https://docs.leafony.com/en/questions/); if that does not answer your question, use the [contact form](https://docs.leafony.com/en/questions/ask/). The same form also takes inquiries about turning a prototype into a product or volume production.
 
-If you need help, [browse common questions](https://docs.leafony.com/en/questions/) or [ask a question](https://docs.leafony.com/en/questions/ask/).
-
-## Introduction materials
-
-See the leaf roles and overall configuration on one page.
-
-- [Leafony overview flyer (Japanese, A4 PDF)](https://docs.leafony.com/downloads/leafony-overview-a4-ja.pdf)
-- [View the flyer as an image (Japanese)](https://docs.leafony.com/downloads/leafony-overview-a4-ja.png)
-
-### Explore application examples
-
-The [Nanocon Handbook, 7th edition (May 2026, Japanese PDF)](https://www.mcpc-jp.org/pdf/nanoconhandbook7han_20260501.pdf), published by MCPC, introduces Leafony and award-winning contest projects.
-
-### Media coverage and features
-
-Explore articles about Leafony and the Trillion-Node Study Group in the [Leafony Shop media coverage list (Japanese)](https://shop.leafony.com/pages/media).
+## Learn more
 
 ## Development background
 
@@ -12470,8 +12446,6 @@ Leafony grew out of the Trillion-Node Engine research and development project su
 The name combines “Leaf” and “Symphony”: individual leaves work together to create something new.
 
 The [Trillion-Node Study Group (Japanese)](https://trillion-node.org/) provides a forum for sharing Leafony technology and applications. For the current business arrangements, see the [Leafony Shop's operator change announcement (Japanese)](https://shop.leafony.com/blogs/news/260307).
-
-[Licensing and trademarks](https://docs.leafony.com/en/license/)
 
 ---
 
