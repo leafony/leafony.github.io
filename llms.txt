@@ -9,15 +9,6 @@
 ## Leafonyを知る・選ぶ
 
 - [Leafonyとは](https://docs.leafony.com/overview/): 小さな基板を組み合わせてIoT機器を試作できるLeafonyの概要。センサ・無線通信・表示の活用例と、キット選びから開発環境、サンプルアプリまでの始め方を紹介します。
-- [キット・製品一覧](https://docs.leafony.com/products/): Leafonyのキット・単品リーフ・アクセサリを選び、技術資料とショップを確認できます。
-- [Basic Kit](https://docs.leafony.com/products/basic/)
-- [Basic Kit 2｜AVR・STM32で作るBLEセンサ](https://docs.leafony.com/products/basic2/): 温湿度・照度・加速度を測り、BLEで送信できるLeafony Basic Kit 2。AVRとSTM32のマイコン、センサ、電源などの内容物と、購入後に試せるデモ・開発手順を紹介します。
-- [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/products/cellular-lpwa-cat-m1/): 環境計測とセルラー通信を試すCellular LPWA Cat-M1 Kit。構成リーフ・付属品の内容物と、開発準備・技術資料を確認できます。
-- [Connector](https://docs.leafony.com/products/conn/)
-- [ESP32 Wi-Fi Kit](https://docs.leafony.com/products/esp32/)
-- [ESP32 Wi-Fi Kit 2](https://docs.leafony.com/products/esp32_2/)
-- [Extension Kit](https://docs.leafony.com/products/extension/)
-- [Nut Plate & Connector Cover](https://docs.leafony.com/products/nut/)
 - [Leafony活用事例](https://docs.leafony.com/cases/): 現場での利用から研究・実証、作品づくりまで。Leafonyを使った取り組みを紹介するページです。事例の掲載を準備しています。
 
 ## はじめて動かす
@@ -57,9 +48,17 @@
 - [KiCad テンプレートプロジェクト](https://docs.leafony.com/pcb/kicad/): KiCad 10.0系でLeafonyの拡張リーフを設計するための、テンプレート登録、ライブラリ設定、設計開始の手順
 - [ピン配置図作成](https://docs.leafony.com/pcb/pinout-editor/): Leafonyのピン配置図と複数リーフのピン使用状況表を作成し、PNG・SVG画像として保存できます。
 
-## リーフ技術資料
+## リーフとキット
 
-- [リーフ技術資料](https://docs.leafony.com/leaf/): 測定・通信・表示など、できることから探すリーフの技術資料
+- [リーフとキット](https://docs.leafony.com/leaf/): 測定・通信・表示など、できることから探すリーフの技術資料
+- [Basic Kit](https://docs.leafony.com/products/basic/)
+- [Basic Kit 2｜AVR・STM32で作るBLEセンサ](https://docs.leafony.com/products/basic2/): 温湿度・照度・加速度を測り、BLEで送信できるLeafony Basic Kit 2。AVRとSTM32のマイコン、センサ、電源などの内容物と、購入後に試せるデモ・開発手順を紹介します。
+- [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/products/cellular-lpwa-cat-m1/): 環境計測とセルラー通信を試すCellular LPWA Cat-M1 Kit。構成リーフ・付属品の内容物と、開発準備・技術資料を確認できます。
+- [Connector](https://docs.leafony.com/products/conn/)
+- [ESP32 Wi-Fi Kit](https://docs.leafony.com/products/esp32/)
+- [ESP32 Wi-Fi Kit 2](https://docs.leafony.com/products/esp32_2/)
+- [Extension Kit](https://docs.leafony.com/products/extension/)
+- [Nut Plate & Connector Cover](https://docs.leafony.com/products/nut/)
 - [AP01 AVR MCU](https://docs.leafony.com/leaf/processor/ap01/)
 - [AP02 ESP32 MCU](https://docs.leafony.com/leaf/processor/ap02/)
 - [AP03 STM32 MCU｜Arduino対応マイコンリーフ](https://docs.leafony.com/leaf/processor/ap03/): STM32L452REI6を搭載したLeafony AP03の仕様、ピン配置、回路図。Arduino IDEのボード設定、温湿度センサの読み取り、BLEビーコンのサンプルへ案内します。

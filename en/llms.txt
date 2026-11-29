@@ -9,9 +9,6 @@ The full text of every page is in https://docs.leafony.com/en/llms-full.txt (Eng
 ## Discover and choose Leafony
 
 - [About Leafony](https://docs.leafony.com/en/overview/): Build IoT prototypes with small sensor, wireless and display boards. Learn about Leafony, choose a kit, set up development tools and try sample applications.
-- [Kits and products](https://docs.leafony.com/en/products/): Explore Leafony kits, individual leaves and accessories, with links to documentation and the shop.
-- [Basic Kit 2: Build BLE Sensors with AVR and STM32](https://docs.leafony.com/en/products/basic2/): Explore the leaves and accessories in Leafony Basic Kit 2, measure temperature, humidity, light and acceleration, and try AVR and STM32 BLE sensor demos.
-- [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/): Explore environmental sensing and cellular communication with the Cellular LPWA Cat-M1 Kit. Check its leaves, accessories, development preparation and documentation.
 - [Leafony case studies](https://docs.leafony.com/en/cases/): Explore how Leafony is used in the field, in research and trials, and in creative projects. Case studies are being prepared.
 
 ## Get started
@@ -54,9 +51,11 @@ The full text of every page is in https://docs.leafony.com/en/llms-full.txt (Eng
 - [KiCad Template Project](https://docs.leafony.com/en/pcb/kicad/): How to register the template, configure libraries, and start designing a Leafony expansion leaf with KiCad 10.0.x
 - [Pin Assignment Editor](https://docs.leafony.com/en/pcb/pinout-editor/): Create Leafony pin assignment diagrams and tables comparing pin usage across leaves, then download them as PNG or SVG images.
 
-## Leaf reference
+## Leaves and kits
 
-- [Leaf Reference](https://docs.leafony.com/en/leaf/): Find leaf specifications by what you can do: measurement, communication, display, and more.
+- [Leaves and Kits](https://docs.leafony.com/en/leaf/): Find leaf specifications by what you can do: measurement, communication, display, and more.
+- [Basic Kit 2: Build BLE Sensors with AVR and STM32](https://docs.leafony.com/en/products/basic2/): Explore the leaves and accessories in Leafony Basic Kit 2, measure temperature, humidity, light and acceleration, and try AVR and STM32 BLE sensor demos.
+- [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/): Explore environmental sensing and cellular communication with the Cellular LPWA Cat-M1 Kit. Check its leaves, accessories, development preparation and documentation.
 - [Processor](https://docs.leafony.com/en/leaf/processor/)
 - [AP01 AVR MCU](https://docs.leafony.com/en/leaf/processor/ap01/)
 - [AP02 ESP32 MCU](https://docs.leafony.com/en/leaf/processor/ap02/)

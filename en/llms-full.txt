@@ -8245,7 +8245,7 @@ After opening the documentation, check that the instructions apply to the model 
 
 ## Cannot find or read the model number
 
-Try taking photos of both sides of the board with your smartphone and zooming in. If the markings are hidden in a stack, you can also compare the leaves listed on your kit's [product page](https://docs.leafony.com/en/products/) with the photos in the [leaf reference](https://docs.leafony.com/en/leaf/).
+Try taking photos of both sides of the board with your smartphone and zooming in. If the markings are hidden in a stack, you can also compare the leaves listed on your kit's page with the photos in [Leaves and kits](https://docs.leafony.com/en/leaf/).
 
 To narrow down the candidates, compare **readable markings, connector type, and the positions of switches and components** with front and back photos in the documentation. For example, a USB-C connector suggests [AZ01C](https://docs.leafony.com/en/leaf/others/az01c/), a text display suggests [AI04](https://docs.leafony.com/en/leaf/io/ai04/), and a CR2032 holder suggests [AV01](https://docs.leafony.com/en/leaf/power/av01/). Compare the whole board and suffix rather than deciding from one feature alone. Disconnect all power before separating leaves to take photos.
 
@@ -9007,13 +9007,13 @@ A lower average current, while retaining the required measurement frequency, suc
 
 ---
 
-# Leaf Reference
+# Leaves and Kits
 
 URL: https://docs.leafony.com/en/leaf/
 
 Find leaf specifications by what you can do: measurement, communication, display, and more.
 
-Find specifications and connections by kit or function. To choose products to buy, see the [kits and products page](https://docs.leafony.com/en/products/). Check the [shop](https://shop.leafony.com/collections/products) for prices, availability, and planned releases.
+Look up kit contents and each leaf's specifications and connections. Check the [shop](https://shop.leafony.com/collections/products) for prices, availability, and planned releases.
 
 This reference also includes leaves supplied in kits and documentation for discontinued leaves.
 
@@ -12721,44 +12721,6 @@ To delete your submission, or to remove or correct published content, contact us
 
 ---
 
-# Kits and products
-
-URL: https://docs.leafony.com/en/products/
-
-Explore Leafony kits, individual leaves and accessories, with links to documentation and the shop.
-
-Browse kits, individual leaves and accessories using the same categories as the shop. Open the documentation for specifications and kit contents, or the shop for prices, availability and purchasing information.
-
-To identify a leaf you already have, use the [leaf reference](https://docs.leafony.com/en/leaf/). It also covers leaves supplied in kits and discontinued products. Links to documentation available only in Japanese are marked below.
-
-## Getting started
-
-Development kits for reading sensors and communicating over BLE or cellular networks. Follow the [quickstart](https://docs.leafony.com/en/getting-started/) for your first readings.
-
-  A kit for exploring environmental sensing and cellular communication. Check the included leaves, accessories and their documentation.
-
-## Communication leaves
-
-Add communication to an MCU leaf. Check each leaf's documentation for required power supplies and network services.
-
-## Power and connections
-
-Supply power from batteries or USB, connect a computer, or measure current.
-
-## Extensions and accessories
-
-Connect external circuits, adjust spacing, and assemble or secure leaves.
-
-## Discontinued kits
-
-Kit contents and related documentation remain available for existing owners. A kit's sales status is separate from the availability of its individual leaves.
-
-For current prices, availability and release information, see the [Leafony Shop product lineup](https://shop.leafony.com/collections/products).
-
-Company and product names mentioned on this website are trademarks or registered trademarks of their respective owners.
-
----
-
 # Basic Kit 2: Build BLE Sensors with AVR and STM32
 
 URL: https://docs.leafony.com/en/products/basic2/
@@ -13233,7 +13195,7 @@ We recommend Basic Kit 2 for first-time users. It arrives assembled and lets you
 - It includes two MCU leaves, AVR and STM32, so you can swap them and try development on each.
 - It also runs on a coin cell, which suits prototyping small battery-powered sensors.
 
-If you want to send data from remote locations over the cellular network (LTE-M), consider the [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/). For an overview of what you can do with Leafony, see [About Leafony](https://docs.leafony.com/en/overview/); for all kits, see [Kits and products](https://docs.leafony.com/en/products/). Check prices, stock, and release dates at [Leafony Shop](https://shop.leafony.com/collections/products).
+If you want to send data from remote locations over the cellular network (LTE-M), consider the [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/). For an overview of what you can do with Leafony, see [About Leafony](https://docs.leafony.com/en/overview/); for all kits, see [Leaves and kits](https://docs.leafony.com/en/leaf/#kits). Check prices, stock, and release dates at [Leafony Shop](https://shop.leafony.com/collections/products).
 
 ---
 
@@ -13327,7 +13289,7 @@ Buy kits and leaves from Leafony Shop. Each product page has current prices, sto
 
 You can buy kits and leaves from [Leafony Shop](https://shop.leafony.com/).
 
-If you are getting started, the [kits and products page](https://docs.leafony.com/en/products/) helps you compare kit contents before visiting the shop product pages.
+If you are getting started, compare kit contents in [Leaves and kits](https://docs.leafony.com/en/leaf/#kits) before visiting the shop product pages. Each leaf page also shows whether the leaf is sold on its own and which kits include it.
 
 Each product page has current pricing, stock, and lead-time information. Some products with documentation may be discontinued or awaiting release.
 

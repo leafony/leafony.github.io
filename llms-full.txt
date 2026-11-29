@@ -9985,7 +9985,7 @@ URL: https://docs.leafony.com/faq/
 
 ## 型番が見つからない・読めない
 
-スマートフォンで基板の表と裏を撮影し、拡大してみてください。重ねたままで印刷が隠れているときは、購入したキットの[製品ページ](https://docs.leafony.com/products/)にある構成リーフと、[リーフ技術資料](https://docs.leafony.com/leaf/)の写真を見比べる方法もあります。
+スマートフォンで基板の表と裏を撮影し、拡大してみてください。重ねたままで印刷が隠れているときは、購入したキットのページにある構成リーフと、[リーフとキット](https://docs.leafony.com/leaf/)の写真を見比べる方法もあります。
 
 候補を絞るときは、**読める文字・端子の種類・スイッチや部品の位置**を、技術資料の表裏の写真と照合します。たとえばUSB-C端子なら[AZ01C](https://docs.leafony.com/leaf/others/az01c/)、文字を表示する画面なら[AI04](https://docs.leafony.com/leaf/io/ai04/)、CR2032用の電池ホルダなら[AV01](https://docs.leafony.com/leaf/power/av01/)が候補になります。外観の一部分だけで決めず、基板全体と末尾の文字も見比べてください。写真を撮るために取り外す場合も、先にすべての電源を外します。
 
@@ -10747,13 +10747,13 @@ PPK2の端子用途は[メーカーのコネクタ説明](https://docs.nordicsem
 
 ---
 
-# リーフ技術資料
+# リーフとキット
 
 URL: https://docs.leafony.com/leaf/
 
 測定・通信・表示など、できることから探すリーフの技術資料
 
-リーフの仕様・接続方法を、キットや機能から探せます。購入する製品は[キット・製品一覧](https://docs.leafony.com/products/)から選べます。価格・在庫・発売予定は[ショップ](https://shop.leafony.com/collections/products)で確認してください。
+キットの内容物と、各リーフの仕様・接続方法を調べられます。価格・在庫・発売予定は[ショップ](https://shop.leafony.com/collections/products)で確認してください。
 
 一覧には、キットに含まれるリーフや生産終了品の資料も掲載しています。
 
@@ -14924,44 +14924,6 @@ MicrosoftはClarityの提供に加え、プライバシーステートメント�
 
 ---
 
-# キット・製品一覧
-
-URL: https://docs.leafony.com/products/
-
-Leafonyのキット・単品リーフ・アクセサリを選び、技術資料とショップを確認できます。
-
-キット・単品リーフ・アクセサリを、ショップと同じ分類から探せます。各製品の「技術資料・内容物」で使い方を、「ショップを見る」で価格・在庫・購入方法を確認できます。
-
-お手元のリーフの型番や仕様を調べる場合は、[リーフ技術資料](https://docs.leafony.com/leaf/)をご覧ください。キットに含まれるリーフや、生産終了品の技術資料も掲載しています。
-
-## はじめて使う
-
-センサの読み取りや、BLE・携帯電話網を使った通信を始めるための開発キットです。[クイックスタート](https://docs.leafony.com/getting-started/)で、最初の動かし方を確認できます。
-
-  環境計測とセルラー通信を試すキットです。構成リーフ・付属品と、それぞれの技術資料を確認できます。
-
-## 通信リーフ
-
-MCUリーフと組み合わせて通信機能を追加します。必要な電源や通信契約は、各リーフの技術資料で確認してください。
-
-## 電源・接続系
-
-電池やUSBでの給電、パソコンとの接続、電流測定に使うリーフです。
-
-## 拡張・アクセサリ
-
-外部回路の接続、リーフ間の間隔調整、組み立て・固定に使います。
-
-## 販売終了キット
-
-お手元のキットを引き続き使えるよう、内容物や関連資料を掲載しています。キットの販売終了と、構成リーフの販売状況は別です。
-
-価格・在庫・発売時期の最新情報は、[Leafony Shopの製品ラインナップ](https://shop.leafony.com/collections/products)でご確認ください。
-
-※本ウェブサイトに記載している会社名、商品名は、各社の商標または登録商標です。
-
----
-
 # Basic Kit
 
 URL: https://docs.leafony.com/products/basic/
@@ -15593,7 +15555,7 @@ URL: https://docs.leafony.com/questions/starter-kit/
 - AVRとSTM32の2種類のマイコンリーフが入っていて、入れ替えて開発を試せます。
 - コイン電池でも動くので、電池で動く小さなセンサの試作に向いています。
 
-携帯電話の回線（LTE-M）で離れた場所からデータを送りたい場合は、[Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/products/cellular-lpwa-cat-m1/)が候補になります。Leafonyでできることの全体は[Leafonyとは](https://docs.leafony.com/overview/)、キットの一覧は[キット・製品一覧](https://docs.leafony.com/products/)で確認できます。価格・在庫・発売時期は[Leafony Shop](https://shop.leafony.com/collections/products)でご確認ください。
+携帯電話の回線（LTE-M）で離れた場所からデータを送りたい場合は、[Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/products/cellular-lpwa-cat-m1/)が候補になります。Leafonyでできることの全体は[Leafonyとは](https://docs.leafony.com/overview/)、キットの一覧は[リーフとキット](https://docs.leafony.com/leaf/#kits)で確認できます。価格・在庫・発売時期は[Leafony Shop](https://shop.leafony.com/collections/products)でご確認ください。
 
 ---
 
@@ -15687,7 +15649,7 @@ Leafony Shopでキットやリーフを購入できます。在庫・価格・�
 
 [Leafony Shop](https://shop.leafony.com/)で、キットやリーフを購入できます。
 
-はじめて使う方は、[キット・製品一覧](https://docs.leafony.com/products/)でキットの内容を見てから、ショップの商品ページへ進むと選びやすくなります。
+はじめて使う方は、[リーフとキット](https://docs.leafony.com/leaf/#kits)でキットの内容を見てから、ショップの商品ページへ進むと選びやすくなります。各リーフのページでも、単品で買えるか、どのキットに含まれるかを確認できます。
 
 価格・在庫・納期の最新情報は、各商品ページでご案内しています。資料が残っている製品の中には、生産終了や販売準備中のものもあります。
 
