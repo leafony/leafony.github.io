@@ -11096,6 +11096,8 @@ The TPS6282533 generates the local `P3V3_BUCK` rail from USB VBUS. The MAX40200A
 ```text
 USB VBUS 5V
   |
+  +-- D1 -- R2 ----------------> FT234XD.CBUS0
+  |
   +-- FB1 ---------------------> FT234XD.VCC
   |                                |
   |                                +--> FT234XD.3V3OUT
@@ -11115,7 +11117,6 @@ USB VBUS 5V
                                                               |
                                                               +--> FT234XD.VCCIO
                                                               +--> TS3A4741.V+
-                                                              +--> LED1 pull-up
                                                               +--> Leafony Bus 3.3V (CN1 F1/B1)
 ```
 
@@ -11128,7 +11129,7 @@ USB VBUS 5V
 | USB disconnected, another leaf supplies 3.3 V | External power is applied to Leafony Bus 3.3 V; MAX40200 blocks reverse current toward the buck converter/VBUS | TS3A4741 OFF | Switch control is OFF because FT234XD.3V3OUT=0 V |
 | USB connected, another leaf also supplies 3.3 V | Check for conflicts between power sources | TS3A4741 ON | If simultaneous supplies are allowed, verify the system's power ORing design |
 
-When USB is disconnected and another leaf supplies 3.3 V, voltage is applied to FT234XD.VCCIO, TS3A4741.V+, and the LED1 pull-up, which are all connected to the `+3.3V rail` after the MAX40200. FT234XD.VCC comes from VBUS and is therefore 0 V; FT234XD.3V3OUT is also 0 V. The TS3A4741 disconnects UART TX/RX.
+When USB is disconnected and another leaf supplies 3.3 V, the `+3.3V rail` after the MAX40200 powers FT234XD.VCCIO and TS3A4741.V+. USB VBUS is at 0 V, so FT234XD.VCC and FT234XD.3V3OUT are also at 0 V. The TS3A4741 disconnects UART TX/RX.
 
 In this state, the estimated battery current flowing into the USB-C leaf is approximately 0.15 µA typical and 2.3 µA maximum, based on datasheet specifications. This consists of MAX40200 reverse leakage (0.07 µA typical / 1.5 µA maximum) and TS3A4741 VCC standby current (0.075 µA typical / 0.75 µA maximum). FT234XD is excluded from this estimate because VCC=0 V with VCCIO=3.3 V is outside its normal operating conditions specified in the datasheet. Measure the Leafony Bus 3.3 V current on actual hardware with USB disconnected.
 
@@ -11163,7 +11164,7 @@ USBLC6-2P6 protects the D+/D- lines. It is placed near the USB-C connector to ke
 
 ### Communication indicator LED
 
-FT234XD CBUS0 is configured for `TX&RXLED#` mode to drive a shared TX/RX communication indicator LED.
+The LED lights up orange when you connect USB and blinks when the UART sends or receives data.
 
 ## Leafony Bus pin assignment
 
@@ -11219,7 +11220,7 @@ Configure the following values in the FT234XD's built-in MTP before mass product
 
 | Parameter | Value | Notes |
 | :--- | :--- | :--- |
-| CBUS0 Function | `TX&RXLED#` | For the LED1 communication indicator |
+| CBUS0 Function | `TX&RXLED#` | For the communication indicator (D1) |
 | Manufacturer Name | User-defined | Example: `mitdir` |
 | Product Description | User-defined | Example: `Leafony USB-UART Bridge` |
 | Serial Number | Unique value | Identifies each device when multiple units are connected |
@@ -11245,6 +11246,7 @@ Configure the following values in the FT234XD's built-in MTP before mass product
 
 - April 2026: Added an overview based on publicly available information
 - June 2026: Added the estimated battery-side current with USB disconnected and descriptions of operating states
+- November 2026: Described the indicator LED behavior and corrected its connection in the power diagram.
 
 ---
 

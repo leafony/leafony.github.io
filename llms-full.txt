@@ -13047,6 +13047,8 @@ USB VBUSからTPS6282533でローカル電源レール `P3V3_BUCK` を生成し�
 ```text
 USB VBUS 5V
   |
+  +-- D1 -- R2 ----------------> FT234XD.CBUS0
+  |
   +-- FB1 ---------------------> FT234XD.VCC
   |                                |
   |                                +--> FT234XD.3V3OUT
@@ -13066,7 +13068,6 @@ USB VBUS 5V
                                                               |
                                                               +--> FT234XD.VCCIO
                                                               +--> TS3A4741.V+
-                                                              +--> LED1 pull-up
                                                               +--> Leafony Bus 3.3V (CN1 F1/B1)
 ```
 
@@ -13079,7 +13080,7 @@ USB VBUS 5V
 | USB未接続、他リーフから3.3V供給 | Leafony Bus 3.3Vは外部から印加。MAX40200がBuck/VBUS方向の逆流を遮断 | TS3A4741 OFF | FT234XD.3V3OUT=0Vのためスイッチ制御はOFF |
 | USB接続、他リーフも3.3V供給 | 電源競合に注意 | TS3A4741 ON | 複数電源の同時接続を許容する場合はシステム側で電源ORing方針を確認 |
 
-USB未接続で他リーフから3.3Vが供給される場合、MAX40200後段の `+3.3V rail` 配下であるFT234XD.VCCIO、TS3A4741.V+、LED1 pull-upには電圧がかかります。一方でFT234XD.VCCはVBUS由来のため0Vであり、FT234XD.3V3OUTも0Vとなります。UARTのTX/RXはTS3A4741により切断されます。
+USB未接続で他リーフから3.3Vが供給される場合、MAX40200後段の `+3.3V rail` からFT234XD.VCCIOとTS3A4741.V+に給電されます。USB VBUSは0Vのため、FT234XD.VCCとFT234XD.3V3OUTも0Vになります。UARTのTX/RXはTS3A4741により切断されます。
 
 この状態でバッテリー側からUSB-Cリーフへ流れる消費電流は、データシート規定値からの見積もりでTyp約0.15µA、Max約2.3µAです。内訳はMAX40200の逆方向リークTyp 0.07µA / Max 1.5µAと、TS3A4741のVCC待機電流Typ 0.075µA / Max 0.75µAです。FT234XDはVCC=0V、VCCIO=3.3Vの条件がデータシート上の通常動作条件ではないため、この見積もりには含めず、実機でUSB未接続時のLeafony Bus 3.3V電流を確認します。
 
@@ -13114,8 +13115,7 @@ D+/D-ラインにはUSBLC6-2P6を配置します。USB-Cコネクタ近傍に置
 
 ### 通信インジケータLED
 
-FT234XDのCBUS0を `TX&RXLED#`
-モードに設定し、TX/RX兼用の通信インジケータLEDを駆動する設計です。
+USBを接続するとLEDがオレンジ色に点灯し、UARTの送受信に合わせて点滅します。
 
 ## Leafony Busピンアサイン
 
@@ -13171,7 +13171,7 @@ FTDI公式のVCPまたはD2XXドライバを使用します。
 
 | パラメータ | 設定値 | 備考 |
 | :--------- | :----- | :--- |
-| CBUS0 Function | `TX&RXLED#` | LED1通信インジケータ用 |
+| CBUS0 Function | `TX&RXLED#` | 通信インジケータ（D1）用 |
 | Manufacturer Name | 任意 | 例: `mitdir` |
 | Product Description | 任意 | 例: `Leafony USB-UART Bridge` |
 | Serial Number | ユニーク値 | 複数台接続時の識別用 |
@@ -13197,6 +13197,7 @@ FTDI公式のVCPまたはD2XXドライバを使用します。
 
 - 2026年4月: 公開情報をもとに概要ページを追加
 - 2026年6月: USB未接続時のバッテリー側消費電流見積もりと動作状態の説明を追加
+- 2026年11月: 通信LEDの表示を追記し、電源図の接続先を修正
 
 ---
 
