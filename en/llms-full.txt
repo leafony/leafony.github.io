@@ -9980,7 +9980,7 @@ It separates the power supply connections of the leaves stacked below AX05B from
 Each power line coming from the lower leaves is split into `IN` and `OUT` on AX05B. Connect the current measurement instrument in series on the line you want to measure, and short `IN` and `OUT` with a jumper on the line you are not measuring.
 
 - Supports current measurement on the Leafony Bus `V33` and `VBUS` lines
-- Provides 2.54 mm pitch right-angle pin headers for both `V33` and `VBUS`
+- Includes 2.54 mm pitch straight pin headers for both `V33` and `VBUS` (soldering required)
 - Power lines that are not being measured can be shorted with jumpers for normal use
 
 ## Specification
@@ -9992,11 +9992,11 @@ Each power line coming from the lower leaves is split into `IN` and `OUT` on AX0
 | Layer | 2 layers |
 | Surface finish | ENIG (Immersion gold) |
 | Bus connector | Leafony Bus (F29/B29) |
-| Measurement connector | 1×4, 2.54 mm pitch, right-angle pin header ×2 |
+| Measurement connector | 1×4, 2.54 mm pitch, straight pin header ×2 |
 
 ## Package contents
 
-AX05B I Meas includes the board, two single-row four-pin right-angle pin headers, and two jumper pins.
+AX05B I Meas includes the board, two single-row four-pin straight pin headers, and two jumper pins.
 
 | Board | Included parts |
 | :--- | :--- |
