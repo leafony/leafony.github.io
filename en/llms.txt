@@ -10,6 +10,7 @@ The full text of every page is in https://docs.leafony.com/en/llms-full.txt (Eng
 
 - [About Leafony](https://docs.leafony.com/en/overview/): Build IoT prototypes with small sensor, wireless and display boards. Learn about Leafony, choose a kit, set up development tools and try sample applications.
 - [Leafony case studies](https://docs.leafony.com/en/cases/): Explore how Leafony is used in the field, in research and trials, and in creative projects. Case studies are being prepared.
+- [Press photos](https://docs.leafony.com/en/press/): Photos you can use when writing about Leafony: leaves laid out together, usage examples, and product photos on a white background. Free to use without credit.
 
 ## Get started
 

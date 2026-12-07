@@ -12683,6 +12683,23 @@ This tool draws the pin information you enter. It does not automatically determi
 
 ---
 
+# Press photos
+
+URL: https://docs.leafony.com/en/press/
+
+Photos you can use when writing about Leafony: leaves laid out together, usage examples, and product photos on a white background. Free to use without credit.
+
+Photos you can use when introducing Leafony in articles, blogs, social media, or presentations.
+
+## Terms of use
+
+- No credit is required. You may use them freely in personal and commercial media.
+- You may resize and crop them.
+
+If you need other photos or more product details, please [contact us](https://docs.leafony.com/en/questions/ask/).
+
+---
+
 # Privacy and analytics
 
 URL: https://docs.leafony.com/en/privacy/
