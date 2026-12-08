@@ -11308,7 +11308,7 @@ URL: https://docs.leafony.com/en/leaf/others/az61/
 
 ## Features
 
-Connect signal and power lines between stacked leaves with this connector. The Leafony Platform uses ACR (Anisotropic Conductive Rubber): conductive elements arranged at a narrow pitch within insulating silicone rubber. Compressing the connector between leaves creates the electrical connections.
+Connect signal and power lines between stacked leaves with this connector. The Leafony Platform uses ACR (Anisotropic Conductive Rubber), which contains closely spaced metal conductors in insulating silicone rubber. Compressing the connector between leaves creates the electrical connections.
 
 ## Tips
 ### Installing and removing connectors
@@ -11320,11 +11320,11 @@ Attach or remove the connector to the leaf board as shown below.
 -- Dismantling
 
 ## Document
-* [Connector test results](https://github.com/Leafony/HW-Design-Files/blob/master/AZ61_Connector/AZ61_Connector_SpecSheet_JA.pdf)
-* [3D drawing](https://github.com/Leafony/HW-Design-Files/blob/master/AZ61_Connector/AZ61_Connector_3D.zip)
+* [Connector test results (Japanese)](https://github.com/leafony/az61_connector/blob/main/AZ61_Connector_SpecSheet_JA.pdf)
+* [3D drawing](https://github.com/leafony/az61_connector/blob/main/AZ61_Connector_3D.zip)
 
 ## Revision history
-* Rev A1.0: First edition, August 2019
+* First edition, August 2019
 
 ---
 

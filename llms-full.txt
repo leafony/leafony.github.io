@@ -13274,8 +13274,8 @@ URL: https://docs.leafony.com/leaf/others/az61/
 -- 取り外し
 
 ## ドキュメント
-* [コネクタの試験結果](https://github.com/Leafony/HW-Design-Files/blob/master/AZ61_Connector/AZ61_Connector_SpecSheet_JA.pdf)
-* [3D図面](https://github.com/Leafony/HW-Design-Files/blob/master/AZ61_Connector/AZ61_Connector_3D.zip)
+* [コネクタの試験結果](https://github.com/leafony/az61_connector/blob/main/AZ61_Connector_SpecSheet_JA.pdf)
+* [3D図面](https://github.com/leafony/az61_connector/blob/main/AZ61_Connector_3D.zip)
 
 ## 変更履歴
 
