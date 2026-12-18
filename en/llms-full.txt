@@ -8336,7 +8336,9 @@ First, search the [public Q&A](https://docs.leafony.com/en/questions/) for the e
 | Adding a leaf or sensor | [Combining leaves and choosing power](https://docs.leafony.com/en/guides/combining-leaves/) |
 | Running a sample | [Running examples](https://docs.leafony.com/en/examples/reproducing/) |
 
-For individual conditions not covered by the documentation, the [question form](https://docs.leafony.com/en/questions/ask/) lets you describe the steps and results you checked. If an order or fault requires action, use the [Leafony Shop contact page (Japanese)](https://shop.leafony.com/pages/contact-us).
+For individual conditions not covered by the documentation, the [question form](https://docs.leafony.com/en/questions/ask/) lets you describe the steps and results you checked.
+
+For shipping and returns, see the [Leafony Shop FAQ](https://shop.leafony.com/en/pages/faq3#faq-shipping). If you need help with a specific order or a faulty product, [contact Leafony Shop](https://shop.leafony.com/en/pages/contact-us).
 
 ---
 
@@ -13102,9 +13104,8 @@ Mitdir Inc. has taken over manufacturing and sales of Leafony. Products you boug
 
 We will continue to update the products and the documentation.
 
-- Products are sold at [Leafony Shop](https://shop.leafony.com/).
-- You can send usage and technical questions through the [contact form](https://docs.leafony.com/en/questions/ask/).
-- For payments, invoices, and receipts, see the Shop's [FAQ (Japanese)](https://shop.leafony.com/pages/faq3). It also gives the qualified invoice registration number for purchases made from the previous operator.
+- For help using Leafony or other technical questions, use the [question form](https://docs.leafony.com/en/questions/ask/).
+- For the previous operator’s qualified invoice registration number, see [Payments and receipts in the Leafony Shop FAQ](https://shop.leafony.com/en/pages/faq3#faq-payment).
 
 ---
 
@@ -13214,7 +13215,9 @@ We recommend Basic Kit 2 for first-time users. It arrives assembled and lets you
 - It includes two MCU leaves, AVR and STM32, so you can swap them and try development on each.
 - It also runs on a coin cell, which suits prototyping small battery-powered sensors.
 
-If you want to send data from remote locations over the cellular network (LTE-M), consider the [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/). For an overview of what you can do with Leafony, see [About Leafony](https://docs.leafony.com/en/overview/); for all kits, see [Leaves and kits](https://docs.leafony.com/en/leaf/#kits). Check prices, stock, and release dates at [Leafony Shop](https://shop.leafony.com/collections/products).
+If you want to send data from remote locations over the cellular network (LTE-M), consider the [Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/). For an overview of what you can do with Leafony, see [About Leafony](https://docs.leafony.com/en/overview/); for all kits, see [Leaves and kits](https://docs.leafony.com/en/leaf/#kits).
+
+Check [product pages](https://shop.leafony.com/en/collections/all) for prices, availability and release dates. For quotations and purchases through a distributor, see the [Leafony Shop FAQ](https://shop.leafony.com/en/pages/faq3#faq-business).
 
 ---
 
@@ -13304,17 +13307,18 @@ For other kits, or when you add sensor or power leaves, check each kit's [Get st
 
 URL: https://docs.leafony.com/en/questions/where-to-buy/
 
-Buy kits and leaves from Leafony Shop. Each product page has current prices, stock, and lead times.
+Find Leafony products and Shop FAQ links for distributors, quotations, payments, shipping and returns.
 
-You can buy kits and leaves from [Leafony Shop](https://shop.leafony.com/).
+Browse [all products at Leafony Shop](https://shop.leafony.com/en/collections/all) to buy kits and leaves. Check each product page for current prices and availability.
 
-If you are getting started, compare kit contents in [Leaves and kits](https://docs.leafony.com/en/leaf/#kits) before visiting the shop product pages. Each leaf page also shows whether the leaf is sold on its own and which kits include it.
+Choose a topic in the Leafony Shop FAQ for help with your purchase.
 
-Each product page has current pricing, stock, and lead-time information. Some products with documentation may be discontinued or awaiting release.
+- [Distributors, authorized resellers, quotations and payment by invoice](https://shop.leafony.com/en/pages/faq3#faq-business)
+- [Payments, invoices and receipts](https://shop.leafony.com/en/pages/faq3#faq-payment)
+- [Shipping costs, delivery times, returns and exchanges](https://shop.leafony.com/en/pages/faq3#faq-shipping)
+- [Buying individual leaves and accessories](https://shop.leafony.com/en/pages/faq3#faq-products)
 
-For a standard purchase, choose products and quantities on the product pages, then proceed from the cart to checkout. To choose a configuration, check [Combining leaves and choosing power](https://docs.leafony.com/en/guides/combining-leaves/) and the [example catalog](https://docs.leafony.com/en/examples/).
-
-If you need an individual quotation document, use the [Leafony Shop contact page (Japanese)](https://shop.leafony.com/pages/contact-us).
+To choose a setup, [compare kits](https://docs.leafony.com/en/leaf/#kits) or read [Combining leaves and choosing power](https://docs.leafony.com/en/guides/combining-leaves/).
 
 ---
 

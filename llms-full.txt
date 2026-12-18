@@ -10076,7 +10076,9 @@ ESP32 Wi-Fi Kit / Kit 2に入っているタッチセンサのデモは、次の
 | リーフやセンサーの追加 | [組み合わせ・電源の選び方](https://docs.leafony.com/guides/combining-leaves/) |
 | サンプルを動かす | [サンプルの動かし方](https://docs.leafony.com/examples/reproducing/) |
 
-資料にない個別の条件については、[質問フォーム](https://docs.leafony.com/questions/ask/)に確認した手順と結果を記入できます。注文や故障への対応が必要な場合は、[Leafony Shopの窓口](https://shop.leafony.com/pages/contact-us)をご利用ください。
+資料にない個別の条件については、[質問フォーム](https://docs.leafony.com/questions/ask/)に確認した手順と結果を記入できます。
+
+配送や返品については[Leafony ShopのFAQ](https://shop.leafony.com/pages/faq3#faq-shipping)をご覧ください。ご注文や故障について個別の対応が必要な場合は、[ショップの窓口](https://shop.leafony.com/pages/contact-us)にご連絡ください。
 
 ---
 
@@ -15461,9 +15463,8 @@ Leafonyの製造・販売はミットディア株式会社が引き継ぎまし�
 
 製品のアップデートや資料の更新も、引き続き行っていきます。
 
-- 製品の購入は[Leafony Shop](https://shop.leafony.com/)で受け付けています。
-- 使い方や技術的な質問は、[お問い合わせフォーム](https://docs.leafony.com/questions/ask/)から送れます。
-- 支払い・請求書・領収書については、Shopの[よくある質問](https://shop.leafony.com/pages/faq3)をご確認ください。以前の運営会社で購入した分の適格請求書の登録番号も、そちらで案内しています。
+- 製品の使い方や技術的なご相談は、[質問フォーム](https://docs.leafony.com/questions/ask/)からお送りください。
+- 旧運営会社の適格請求書発行事業者の登録番号は、[Leafony ShopのFAQ「お支払い・領収書」](https://shop.leafony.com/pages/faq3#faq-payment)で確認できます。
 
 ---
 
@@ -15573,7 +15574,9 @@ URL: https://docs.leafony.com/questions/starter-kit/
 - AVRとSTM32の2種類のマイコンリーフが入っていて、入れ替えて開発を試せます。
 - コイン電池でも動くので、電池で動く小さなセンサの試作に向いています。
 
-携帯電話の回線（LTE-M）で離れた場所からデータを送りたい場合は、[Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/products/cellular-lpwa-cat-m1/)が候補になります。Leafonyでできることの全体は[Leafonyとは](https://docs.leafony.com/overview/)、キットの一覧は[リーフとキット](https://docs.leafony.com/leaf/#kits)で確認できます。価格・在庫・発売時期は[Leafony Shop](https://shop.leafony.com/collections/products)でご確認ください。
+携帯電話の回線（LTE-M）で離れた場所からデータを送りたい場合は、[Cellular LPWA Cat-M1 Kit](https://docs.leafony.com/products/cellular-lpwa-cat-m1/)が候補になります。Leafonyでできることの全体は[Leafonyとは](https://docs.leafony.com/overview/)、キットの一覧は[リーフとキット](https://docs.leafony.com/leaf/#kits)で確認できます。
+
+価格・在庫・発売時期は[各商品ページ](https://shop.leafony.com/collections/all)、お見積もりや商社経由の購入は[Leafony ShopのFAQ](https://shop.leafony.com/pages/faq3#faq-business)をご覧ください。
 
 ---
 
@@ -15663,17 +15666,18 @@ CR2032コイン電池は1個付属しています。USBケーブルは付属し�
 
 URL: https://docs.leafony.com/questions/where-to-buy/
 
-Leafony Shopでキットやリーフを購入できます。在庫・価格・納期は各商品ページでご案内しています。
+Leafony Shopの購入先と、商社経由の購入・見積書・お支払い・配送・返品に関するFAQをご案内します。
 
-[Leafony Shop](https://shop.leafony.com/)で、キットやリーフを購入できます。
+キットやリーフは[Leafony Shopの商品一覧](https://shop.leafony.com/collections/all)から購入できます。最新の価格や在庫は各商品ページでご確認ください。
 
-はじめて使う方は、[リーフとキット](https://docs.leafony.com/leaf/#kits)でキットの内容を見てから、ショップの商品ページへ進むと選びやすくなります。各リーフのページでも、単品で買えるか、どのキットに含まれるかを確認できます。
+購入に関するご質問は、Leafony Shopのよくある質問から該当する項目をお選びください。
 
-価格・在庫・納期の最新情報は、各商品ページでご案内しています。資料が残っている製品の中には、生産終了や販売準備中のものもあります。
+- [商社・正規取扱店、見積書、掛け払い](https://shop.leafony.com/pages/faq3#faq-business)
+- [お支払い、請求書、領収書](https://shop.leafony.com/pages/faq3#faq-payment)
+- [送料、お届けの目安、返品・交換](https://shop.leafony.com/pages/faq3#faq-shipping)
+- [リーフやアクセサリの単品購入](https://shop.leafony.com/pages/faq3#faq-products)
 
-通常の購入は、商品ページで商品と数量を選び、カートから購入手続きへ進めます。組み合わせを選ぶ際は、[リーフの組み合わせ・電源の選び方](https://docs.leafony.com/guides/combining-leaves/)と[サンプル一覧](https://docs.leafony.com/examples/)で対象構成を確認できます。
-
-個別の見積書が必要な場合は、[Leafony Shopの窓口](https://shop.leafony.com/pages/contact-us)をご利用ください。
+製品を選ぶときは、[キットの一覧](https://docs.leafony.com/leaf/#kits)や[リーフの組み合わせ・電源の選び方](https://docs.leafony.com/guides/combining-leaves/)をご覧ください。
 
 ---
 

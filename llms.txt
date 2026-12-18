@@ -123,7 +123,7 @@
 - [AC09のセルラー通信には、何ボルトの電源が必要ですか？](https://docs.leafony.com/questions/ac09-voltage/): AC09は3.3Vで給電します。電池駆動にはAV06と乾電池などの組み合わせがおすすめです。Basic Kit 2のコイン電池電源との違いも説明します。
 - [外部のセンサーを接続できますか？](https://docs.leafony.com/questions/external-sensors/): 拡張リーフやAI05のI2C端子から接続できます。電源・信号電圧・ピン割り当て・I2Cアドレスを確認します。
 - [どんなセンサーがありますか？](https://docs.leafony.com/questions/sensor-options/): AI01・AI05の温湿度・照度・加速度・気圧などを紹介します。販売終了のAI02・AI03と、追加実装のセンサーを区別して説明します。
-- [Leafonyはどこで買えますか？](https://docs.leafony.com/questions/where-to-buy/): Leafony Shopでキットやリーフを購入できます。在庫・価格・納期は各商品ページでご案内しています。
+- [Leafonyはどこで買えますか？](https://docs.leafony.com/questions/where-to-buy/): Leafony Shopの購入先と、商社経由の購入・見積書・お支払い・配送・返品に関するFAQをご案内します。
 - [無線リーフの技適は取得されていますか？](https://docs.leafony.com/questions/radio-certification/): 認証されたモジュールとアンテナを指定条件で使う場合の考え方と、モジュール本体の表示の確認方法を説明します。
 - [STM32のCoreとRTCライブラリは、どう組み合わせますか？](https://docs.leafony.com/questions/stm32-rtc-core/): STM32RTCとArduino Coreには対応する版の組み合わせがあります。旧サンプルを使う場合も、現在の対応条件を確認できます。
 - [WindowsのC#アプリからLeafonyのBLEデータを受信できますか？](https://docs.leafony.com/questions/windows-ble/): GATT通信に対応した構成なら、WindowsのBLE APIで受信するアプリを検討できます。送受信するUUIDとデータ形式の確認から始めます。
