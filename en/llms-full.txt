@@ -18,15 +18,73 @@ Official documentation for Leafony — an ultra-compact, low-power open innovati
 
 URL: https://docs.leafony.com/en/cases/
 
-Explore how Leafony is used in the field, in research and trials, and in creative projects. Case studies are being prepared.
+Discover what you can build with Leafony, from example setups to field projects and creative work. Explore the background, system configuration and practical considerations.
 
-Explore Leafony in the field, in research and trials, and in creative projects.
+Discover what you can build with Leafony, from example setups to field projects and creative work.
 
-Case studies are being prepared. We will share how Leafony is used, along with the background, system setup and design choices behind each project.
+Explore the background, system configuration and practical considerations for each project.
 
 Entries from the 7th NanoCon application contest in 2026 are planned for publication after the event, with permission from the contributors.
 
-[About Leafony](https://docs.leafony.com/en/overview/) / [Try sample apps](https://docs.leafony.com/en/examples/)
+[About Leafony](https://docs.leafony.com/en/overview/) ／ [Try sample apps](https://docs.leafony.com/en/examples/)
+
+---
+
+# Logging temperature and humidity without Wi-Fi | Leafony × 1NCE
+
+URL: https://docs.leafony.com/en/cases/1nce/
+
+An example setup for warehouse monitoring without Wi-Fi. Use the STM32 Leafony Cat-M1 Kit and a 1NCE SIM to send readings to Google Sheets every 10 minutes.
+
+What time in the afternoon does the warehouse get hottest when no one is there?
+
+Even where the office Wi-Fi does not reach, you can check temperature and humidity remotely if **Cat-M1** is available. Cat-M1 is a communication technology for IoT devices that uses mobile operators’ LTE networks.
+
+This example considers a warehouse setting. It uses the **AP03B (STM32) version of the Leafony Cat-M1 Kit and a 1NCE SIM to send readings to Google Sheets every 10 minutes**.
+
+  The Cat-M1 Kit stacks sensor, microcontroller, communication and power leaves. The battery holder shown is empty.
+
+## How readings reach your spreadsheet
+
+The BME280 on the **AI05** environmental sensor leaf measures temperature and humidity. The **AP03B** microcontroller reads the values and sends them through the **AC09** communication leaf fitted with a 1NCE SIM. You do not need a Wi-Fi router or a dedicated receiver in the warehouse.
+
+The receiver uses **Google Apps Script**, which runs programs on Google’s services. When it receives temperature and humidity data, it appends a row to the `temperature` sheet in Google Sheets. The columns show the time of receipt (UTC), temperature (°C) and relative humidity (%RH).
+
+An **AV06** power leaf and battery holder supply power. After uploading the program, the device is intended to run with the computer disconnected. See the [Cat-M1 Kit contents](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/#contents) for the full combination, including the AZ01C programming connection and spacer leaf.
+
+## Why use 1NCE?
+
+1NCE is a connectivity service for IoT devices that send small amounts of data. The following features are useful for this kind of logging:
+
+- **Plan connectivity costs.** The IoT flat-rate plan uses prepaid data with no monthly subscription charge and an included data allowance.
+- **Check SIM status and usage.** The customer portal lets you monitor data usage when deciding on a reporting interval and operating period.
+- **Start with the included SIM.** The STM32 Cat-M1 Kit described here includes a 1NCE SIM, and the existing sample explains the connection settings.
+
+SIMs have a service lifetime and a data allowance. Check total usage, including connection and response traffic as well as the readings themselves. For service terms in Japan, see [SoftBank’s official 1NCE information (Japanese)](https://www.softbank.jp/business/service/iot/1nce/). The service described there is for business customers.
+
+## Find the afternoon peak from 10-minute readings
+
+Collect a day of readings and plot a line chart with time on the horizontal axis and temperature on the vertical axis. For example, to examine 1–5 pm in Japan, select 04:00–08:00 UTC on the same day. The row with the highest temperature also shows the humidity at that time.
+
+This example sets the sample’s transmission interval to 10 minutes. The sheet records when data arrive, so gaps between rows depend on communication conditions. If the entry after 04:00 is at 04:30, the line connecting those points cannot tell you what happened in between. Check for missing periods before comparing daily peaks in the available records.
+
+## Before you leave the device on site
+
+1. **Test at your desk.** Check the SIM status, remaining data and access point name (APN). Follow the sample to set a 10-minute interval and confirm that new rows appear.
+2. **Start it in its intended position.** Metal shelves and walls can affect reception. Start the device on battery power with the computer disconnected, and check that several rows arrive about 10 minutes apart.
+3. **Protect it for the environment.** Avoid direct sunlight and heat from equipment, and allow air to circulate around the sensor. Protect the boards from condensation and water droplets. Check measurements and reception with the device in its enclosure.
+4. **Plan for longer runs.** The microcontroller and modem stay active between transmissions in this sample. Measure current draw and SIM data usage before choosing a battery replacement schedule and reporting interval.
+
+## Try this setup
+
+The [Google Sheets temperature and humidity sample](https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac09_google_sheets/) includes a video and instructions for preparing the spreadsheet, configuring the SIM, uploading the program and checking saved results. Access to the source code requires a non-disclosure agreement (NDA). See that page for how to obtain it.
+
+The sample targets **AP03B (STM32) + AI05 + AC09**. The program will not run as written on the Renesas RA4M1 kit. To obtain the matching setup, [ask the Leafony Shop about the STM32 configuration](https://shop.leafony.com/en/pages/contact-us).
+
+- [Explore the Cat-M1 Kit configuration and documentation](https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/)
+- [Read the AC09 specifications](https://docs.leafony.com/en/leaf/communication/ac09/) · [View the AC09 communication leaf in the Leafony Shop](https://shop.leafony.com/en/products/ac09-cat-m1-ty)
+
+For help choosing a communication technology, see [mitdir’s comparison of IoT wireless options (Japanese)](https://mitdir.jp/column/iot-wireless-comparison).
 
 ---
 
@@ -3717,6 +3775,8 @@ This guide sets `SEND_INTERVAL_MS` to `600000UL` (10 minutes). The GitHub develo
 The intended configuration runs from a battery connected to AV06 with USB disconnected. After programming, the firmware automatically waits at startup until it can obtain the time from the modem, then starts sending temperature and humidity. Entering the time from a computer is not required.
 
 Follow the steps below to check sensor readings, communication and saved results in sequence.
+
+[See an example warehouse setup with Leafony and 1NCE](https://docs.leafony.com/en/cases/1nce/) for ideas on using the records and placing the device.
 
 The [Apps Script settings screenshot](https://codelabs.developers.google.com/google-docs-adk-agent#4) was cropped and adapted from Google Codelabs ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
@@ -12794,6 +12854,8 @@ Cellular LPWA uses cellular networks for low-power IoT devices. This kit uses AC
 AV06 supplies power and accepts the included PH-connector battery holder for two AA cells.
 
 Start with the [Cat-M1 Kit Start Guide and video](https://docs.leafony.com/en/getting-started/cellular-lpwa-cat-m1/#start-guide-video) to check additional items, assembly order and sample settings. The [Google Sheets temperature and humidity sample](https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac09_google_sheets/) targets this kit's AP03B + AI05 + AC09 configuration.
+
+[See the Leafony × 1NCE example](https://docs.leafony.com/en/cases/1nce/) to explore temperature and humidity logging without Wi-Fi. It uses the AP03B (STM32) configuration; the program will not run as written on the Renesas RA4M1 kit.
 
 ## Watch the assembly video
 
