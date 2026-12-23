@@ -9869,7 +9869,7 @@ Connect leaf signal and power lines to external circuits for prototyping and sig
 
 URL: https://docs.leafony.com/en/leaf/extension/ax02b/
 
-These photos show the AX02B board from the front, back, and an angle.
+The front has the green connector and printed pin numbers. The back has exposed gold contacts and the model number “AX02B 29-pin”.
 
 ## Features
 
@@ -9893,9 +9893,11 @@ AX02B is a minor revision of [AX02 29 pin](https://docs.leafony.com/en/leaf/exte
 
 “Port” in the diagram indicates the through-hole number connected to each Leafony Bus pin.
 
-Viewed from the back side, where the pin numbers are printed, with the Leafony Bus contacts at the top, the pin numbers advance downward in groups of five from the upper left. The through-holes are arranged in six columns and five rows, with the bottom-right hole not connected (NC). Viewed from the front side, which has the connector, the layout is mirrored left to right: pin 1 is at the upper right and the unconnected hole is at the lower left.
+**With the front facing you and the green connector at the top, pin 1 (V33) is at the upper left.** The through-holes form six columns and five rows. Pins 1–5 run down the leftmost column, pins 6–10 run down the next column, and so on. The bottom-right hole is not connected (NC).
 
-| Column | Pins |
+Turn the board over, keeping the Leafony Bus contacts at the top. Viewed from the back, pin 1 is at the upper right and the unconnected hole is at the lower left.
+
+| Column from the left (front view) | Pins from top to bottom |
 | :--- | :--- |
 | 1 | 1, 2, 3, 4, 5 |
 | 2 | 6, 7, 8, 9, 10 |
