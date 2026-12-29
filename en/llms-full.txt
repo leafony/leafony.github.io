@@ -3758,6 +3758,65 @@ The displayed inputs are pins 7, 9, 22, 26 and 28. Pin 24 is omitted because it 
 
 ---
 
+# Send AI05 temperature, humidity and pressure readings over LTE-M with AC08
+
+URL: https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac08-ai05/
+
+Use AP03 to read AI05 and AV06 battery voltage, then send one measurement at a time to SORACOM Harvest Data with AC08 and PlatformIO.
+
+Use a cellular connection to monitor a field or warehouse beyond Wi-Fi range. Check readings on your computer before sending a single measurement. Powering up does not send any data.
+
+:::note[Prototype]
+The project builds for AP03. Physical sensor readings and end-to-end delivery are unverified. For AI01, use the [original quick start (Japanese)](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/lte-m_soracom_1/).
+:::
+
+## Parts
+
+| Group | What you need |
+| --- | --- |
+| Included with the AC08 power and environmental sensor set | [AC08](https://docs.leafony.com/en/leaf/communication/ac08/) for LTE-M, [AI05](https://docs.leafony.com/en/leaf/io/ai05/) for sensing and [AV06](https://docs.leafony.com/en/leaf/power/av06/) for power |
+| Programming and assembly | AP03, AZ01, a Micro USB data cable, AZ63 nut plate, two M2 × 16 mm screws and a computer |
+| Power | A JST PH battery holder and three AA cells |
+| Sending only | An active SORACOM plan-D nanoSIM in Japan with Harvest Data configured |
+
+You can reuse AP03 and AZ01 from Basic Kit 2. Remove AI01 and AV01. AI01 shares an interrupt line with AI05. AV01 shares the battery ADC address with AV06.
+
+## Assembly and programming
+
+1. Disconnect USB and batteries. Following the [assembly guide](https://docs.leafony.com/en/getting-started/assembly/), stack AI05, AZ01, AP03, AC08 and AV06 from top to bottom. For transmission, insert the nanoSIM in AC08 before powering up.
+2. Set up [PlatformIO for AP03](https://docs.leafony.com/en/environment/stm32/platformio/) and install Git. Unzip the project below and open the folder containing `platformio.ini`.
+3. Select Build. Keep `ststm32@19.5.0` for compatibility with the AC08 library. Follow the AP03 guide to upload the firmware and return to normal boot mode.
+
+[Download the PlatformIO project (ZIP)](https://docs.leafony.com/downloads/ac08-ai05.zip)
+
+## Measure locally
+
+Open the serial monitor at **115200 baud** and enter `m`. The program reads the BME280 on AI05 and includes the battery voltage from AV06 if available. These numbers illustrate the format.
+
+```json
+{"temperature_C":23.4,"humidity_pct":56.7,"pressure_hPa":1013.2,"battery_mV":4383}
+```
+
+Values are temperature (°C), relative humidity (%), pressure (hPa) and estimated battery voltage (mV). The last field represents the AV06 input, separate from its regulated 3.3 V output.
+
+## Send one reading
+
+1. [Register the SIM and configure its group (Japanese)](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/lte-m_soracom_1/#%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E4%BD%9C%E6%88%902). Enable Harvest Data and use the default Unified Endpoint configuration. Data and storage charges may apply.
+2. With the battery holder connected and AV06 switched on, enter `s` once. The board takes a fresh reading and sends it to `unified.soracom.io` on TCP port `23080`. There are no automatic retries.
+3. Check `Endpoint reply`, then verify the timestamp and readings for the selected SIM in the SORACOM console. A reply alone does not confirm storage.
+
+## Troubleshooting
+
+| Message | Check |
+| --- | --- |
+| `BME280 not found` | Power off and check AI05 orientation and contacts. The default address is `0x76`. |
+| `Check AV06` | Check the [battery voltage example](https://docs.leafony.com/en/leaf/power/av06/#sample-application). The program omits unavailable voltage data. |
+| `AC08 not found` / `Modem startup failed` | Check AC08 and the AV06 power supply. Transmission peaks at 400 mA. |
+| `LTE-M attach failed` | Check plan-D SIM status and coverage. |
+| `no reply` | Check stored data and group settings before resending. |
+
+---
+
 # Save temperature and humidity to Google Sheets with AC09 Cat-M1 TY
 
 URL: https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac09_google_sheets/
@@ -9534,6 +9593,8 @@ For details, see [Installing Libraries](https://docs.leafony.com/en/environment/
 
 ## Sample applications
 
+[Send AI05 readings over LTE-M with AC08](https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac08-ai05/)
+
 - [Cellular communication quick start (Japanese)](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/lte-m_soracom_1/)
 
 ## Documents
@@ -10839,6 +10900,8 @@ These reference images were generated from the KiCad board data. They omit compo
 
 ## Software
 
+[Send AI05 readings over LTE-M with AC08](https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac08-ai05/)
+
 For a complete walkthrough of the regular-reading sample, including measured output, see [Read temperature, humidity, pressure and acceleration with AI05](https://docs.leafony.com/en/examples/beginner/stm32-mcu/env-sensors/).
 
 PlatformIO + Arduino examples are available for AI05 with the [AP03 STM32 MCU](https://docs.leafony.com/en/leaf/processor/ap03/). Each example is a separate project.
@@ -11864,6 +11927,14 @@ See the [Leafony pin assignment data](https://github.com/Leafony/Documents/tree/
 
 ## Sample application
 
+### Read the battery voltage with AV06
+
+The [AC08 and AI05 project](https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac08-ai05/) includes AV06 code. Enter `m` in the serial monitor to read the battery without sending data. Divide `battery_mV` by 1000 to get the approximate voltage across the battery pack.
+
+The ADC081C027 at `0x50` measures half the input through two equal resistors. Using a nominal 3.3 V reference, the estimated input in volts is the 8-bit reading × 3.3 × 2 ÷ 256. Remove AV01 before using AV06 because both share the same address.
+
+The AVR example below uses AV01 and a coin cell. For AV06, use its JST PH holder and two or three dry cells instead of the pictured power supply.
+
 - [Read battery voltage](https://docs.leafony.com/en/examples/beginner/avr-mcu/basic/read_battery/)
 
 ## Documents
@@ -12814,22 +12885,29 @@ Explore the leaves and accessories in Leafony Basic Kit 2, measure temperature, 
 
 ## Overview
 
-Basic Kit 2 lets you build a compact IoT sensor device that measures temperature, humidity, light and acceleration and sends the data over [Bluetooth Low Energy (BLE)](https://docs.leafony.com/en/terms/#ble). It supports coin cell operation, and you can swap the AVR and STM32 [MCU (microcontroller)](https://docs.leafony.com/en/terms/#mcu) leaves to develop programs using the same sensors.
+Basic Kit 2 is a compact IoT development kit that measures temperature, humidity, light and acceleration and sends readings over [Bluetooth Low Energy (BLE)](https://docs.leafony.com/en/terms/#ble). It runs on a coin cell and comes with a plastic case with a magnet.
 
-It includes AVR (ATmega328P) and STM32 (STM32L452REI6) MCU leaves, BLE, temperature, humidity, illuminance and acceleration sensors, and a plastic case with a magnet.
+## How the leaves work together
 
-The kit ships with the AVR MCU assembled and a demo installed on each MCU. Start the [preinstalled AVR demo](https://docs.leafony.com/en/getting-started/basic/) without changing the stack. When you need more memory or processing capacity, you can swap in the included STM32 MCU. The [STM32 demo](https://docs.leafony.com/en/getting-started/basic2/) is an optional guide to try sensor logging and BLE communication after the swap.
+Each small board has a specific function and is called a leaf. In the preassembled kit, four leaves work together to measure and transmit data.
 
-  Japanese flyer. Select the image to open the full-size version in a new tab.
+| Leaf | Function |
+| --- | --- |
+| AI01 4-Sensors | Measures temperature, humidity, light and acceleration. |
+| AP01 AVR MCU | Reads the sensors and processes the data with an ATmega328P microcontroller. |
+| AC02 BLE Sugar | Sends readings to a phone or computer. |
+| AV01 CR2032 | Supplies power from the coin cell to the stack. |
 
-[View the Basic Kit 2 flyer (Japanese, A4 PDF)](https://docs.leafony.com/downloads/leafony-basic-kit-2-a4-ja.pdf)
+For more memory or processing capacity, swap the AP01 for the included AP03 STM32 MCU (STM32L452REI6). Keep the same sensor, communication and power leaves. Disconnect all power sources before swapping leaves.
 
 ## Contents
 
 ## Next steps
 
-- [Run the preinstalled AVR demo](https://docs.leafony.com/en/getting-started/basic/)
-- [Try the STM32 demo when needed](https://docs.leafony.com/en/getting-started/basic2/)
+Both MCU leaves come with a preinstalled demo.
+
+- [View sensor readings with the AVR demo](https://docs.leafony.com/en/getting-started/basic/) — Use the assembled kit without flashing a program.
+- [Try logging and BLE communication with STM32](https://docs.leafony.com/en/getting-started/basic2/) — Follow this guide after installing the AP03.
 - [Choose development tools for your own programs](https://docs.leafony.com/en/environment/)
 - [Browse sample applications](https://docs.leafony.com/en/examples/)
 

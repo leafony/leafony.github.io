@@ -195,6 +195,7 @@
 - [STM32 LoRa 署名付き通信](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/stm32_lora_signed_communication/): このチュートリアルではAC07 LoRa Maryリーフに搭載されるATECC608Aを使用して、LoRaの通信に署名をつける方法を紹介します。 通信に署名をつけることで、データの送り元が、受信者が意図したデバイスであるかどうかを判定することができ、通信の安全性が向上します。
 - [Web Bluetoothを使ったIoTアプリ入門](https://docs.leafony.com/examples/advanced/avr-mcu/basic/webbluetooth_iot/): このサンプルはBasic Kit スタートガイドで紹介したものと同様です。ソースコードを読みながら、動作を理解していきましょう。 ※本ウェブサイトに記載している会社名、商品名は、各社の商標または登録商標です。
 - [STM32 セルラー通信クイックスタート](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/lte-m_soracom_1/): ^1 : このサンプルのセルラー通信は、携帯電話のLTE網を使うIoT向けのCat-M1方式です。
+- [AC08とAI05で温湿度・気圧をLTE-M送信](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac08-ai05/): AP03でAI05の温度・湿度・気圧とAV06の電池電圧を読み、AC08からSORACOM Harvest Dataに1件ずつ送るPlatformIO作例です。
 - [AC09 Cat-M1 TYで温湿度データをGoogle スプレッドシートに保存](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac09_google_sheets/): Cellular LPWA Cat-M1 KitのAI05 Env Sensorsで測定した温湿度データを、AP03BとAC09で10分間隔でGoogle スプレッドシートに送信・保存するサンプル
 - [STM32 LoRa 受信機](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/stm32_lora_rx/): AC07 LoRa Mary でデータを受信する最もシンプルなサンプルプロジェクトです。 LoRa送信機やLoRa送信機 + 4-Sensorsのデータを受信することができます。
 - [Google SheetsをつかったIoTサービス入門](https://docs.leafony.com/examples/advanced/avr-mcu/basic/google_sheets_iot/): Leafony Beacon1)とRaspberry Piとを使ってIoT環境センサを作り、Google スプレッドシートを使って、センサデータを可視化します。

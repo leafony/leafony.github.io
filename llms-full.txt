@@ -4459,6 +4459,65 @@ Wi-Fiへの接続と画面表示は[ESP32キットのスタートガイド](http
 
 ---
 
+# AC08とAI05で温湿度・気圧をLTE-M送信
+
+URL: https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac08-ai05/
+
+AP03でAI05の温度・湿度・気圧とAV06の電池電圧を読み、AC08からSORACOM Harvest Dataに1件ずつ送るPlatformIO作例です。
+
+畑や倉庫の温度・湿度・気圧を、Wi-Fiの届かない場所から携帯回線で送る作例です。まずパソコンで測定値を確認し、必要なときだけ1回送ります。電源を入れただけでは送信しません。
+
+:::note[検証用の作例]
+AP03向けにビルド済みです。実機での測定と回線経由の保存は未確認です。AI01を使う場合は[従来のクイックスタート](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/lte-m_soracom_1/)をご覧ください。
+:::
+
+## 用意するもの
+
+| 構成 | 用意するもの |
+| --- | --- |
+| AC08の「電源＋環境センサ付き」に含まれるもの | [AC08](https://docs.leafony.com/leaf/communication/ac08/)（通信）、[AI05](https://docs.leafony.com/leaf/io/ai05/)（測定）、[AV06](https://docs.leafony.com/leaf/power/av06/)（電源） |
+| 書き込みと組み立て | [AP03](https://docs.leafony.com/leaf/processor/ap03/)、[AZ01](https://docs.leafony.com/leaf/others/az01/)、データ転送対応のMicro USBケーブル、AZ63ナットプレート、M2×16 mmネジ2本、パソコン |
+| 電源 | JST PHコネクタ付き電池ボックスと単3形乾電池3本 |
+| 送信時のみ | 日本国内のSORACOM plan-DのnanoSIM、通信契約、Harvest Dataの設定 |
+
+Basic Kit 2をお持ちなら、付属のAP03とAZ01を使えます。AI01はAI05と割り込み線が、AV01はAV06と電圧測定のアドレスが重なるので、この構成では外します。
+
+## 組み立てと書き込み
+
+1. USBケーブルと電池を外します。[組み立て手順](https://docs.leafony.com/getting-started/assembly/)に従い、上からAI05、AZ01、AP03、AC08、AV06の順に重ねて固定します。送信も試す場合は、電源を入れる前にAC08にnanoSIMを装着します。
+2. [AP03のPlatformIO設定](https://docs.leafony.com/environment/stm32/platformio/)を済ませ、Gitをインストールします。下のZIPを展開し、`platformio.ini` が入ったフォルダーを開きます。
+3. PlatformIOの「Build」でビルドします。AC08用ライブラリと互換性のある `ststm32@19.5.0` を指定しています。AP03の手順に従って書き込み、通常起動に戻します。
+
+[PlatformIOの作例をダウンロード（ZIP）](https://docs.leafony.com/downloads/ac08-ai05.zip)
+
+## 送信せずに測る
+
+シリアルモニターを **115200 bps** で開き、半角の `m` を送ります。AI05のBME280を読み、AV06の電池電圧を取得できた場合は一緒に表示します。以下の数値は説明用です。
+
+```json
+{"temperature_C":23.4,"humidity_pct":56.7,"pressure_hPa":1013.2,"battery_mV":4383}
+```
+
+左から温度（℃）、相対湿度（%）、気圧（hPa）、電池電圧の概算（mV）です。電池電圧はAV06への入力で、リーフに供給する3.3 Vとは異なります。
+
+## SORACOMに1件送る
+
+1. [SIM登録とグループ設定](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/lte-m_soracom_1/#%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AE%E4%BD%9C%E6%88%902)を確認し、対象SIMのグループでHarvest Dataを有効にします。Unified Endpointは標準の設定を使います。通信やデータの保存には料金がかかる場合があります。
+2. AV06に電池ボックスを接続し、電源を入れた状態で `s` を1回送ります。新しく測定した値をAC08から `unified.soracom.io` のTCPポート `23080` に送ります。自動で再送しません。
+3. シリアルモニターの `Endpoint reply` を確認します。SORACOMのユーザーコンソールで対象SIMのデータを開き、送信時刻と測定値を照合してください。応答だけでは保存の確認はできません。
+
+## うまくいかないとき
+
+| 表示 | 確認すること |
+| --- | --- |
+| `BME280 not found` | 電源を切り、AI05の向きと接触を確認します。標準のアドレスは `0x76` です。 |
+| `Check AV06` | [電池電圧の読み方](https://docs.leafony.com/leaf/power/av06/#%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%82%A2%E3%83%97%E3%83%AA)を確認します。電圧が取得できないときは電圧を省いて送信します。 |
+| `AC08 not found` / `Modem startup failed` | AC08の接続とAV06の給電を確認します。通信時はピークで400 mAが必要です。 |
+| `LTE-M attach failed` | plan-DのSIMの状態とサービスエリアを確認します。 |
+| `no reply` | 再送の前に、対象SIMの保存データとグループ設定を確認します。 |
+
+---
+
 # AC09 Cat-M1 TYで温湿度データをGoogle スプレッドシートに保存
 
 URL: https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac09_google_sheets/
@@ -11516,6 +11575,8 @@ LTE-M Maryは、工事設計認証されたChip antenna(1019-085A)を搭載し�
 詳しくは、[こちら](https://docs.leafony.com/environment/avr/arduino/#1-%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E3%83%A9%E3%82%A4%E3%83%96%E3%83%A9%E3%83%AA)を参照してください。
 
 ## サンプルアプリ
+
+[AC08とAI05で温湿度・気圧をLTE-M送信](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac08-ai05/)
 * [セルラー通信クイックスタート](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/lte-m_soracom_1/)
 
 ## ドキュメント　
@@ -12800,6 +12861,8 @@ KiCad基板データから生成した参考画像です。部品の3Dモデル�
 
 ## ソフトウェア
 
+[AC08とAI05で温湿度・気圧をLTE-M送信](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac08-ai05/)
+
 定期読み取りの準備から実測確認までの手順は、[AI05で温湿度・気圧・加速度を読む](https://docs.leafony.com/examples/beginner/stm32-mcu/env-sensors/)にまとめています。
 
 [AP03 STM32 MCU](https://docs.leafony.com/leaf/processor/ap03/)とAI05を組み合わせる、PlatformIO＋Arduinoのサンプルを用意しています。各サンプルは独立したプロジェクトです。
@@ -13850,6 +13913,15 @@ URL: https://docs.leafony.com/leaf/power/av06/
 | Connector | JST PH connector                             |
 
 ## サンプルアプリ
+
+### AV06で乾電池の電圧を読む
+
+[AC08とAI05の作例](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac08-ai05/)にAV06の読み取り処理が入っています。シリアルモニターから `m` を送ると通信せずに測定できます。`battery_mV` を1000で割ると、電池ボックス全体の電圧の目安をVで確認できます。
+
+AV06のADコンバータ（ADC081C027、I2Cアドレス `0x50`）は同じ抵抗値の2本の抵抗で入力電圧を半分にして測ります。基準電圧を3.3 Vとすると、入力電圧の概算は「8ビットの読み取り値 × 3.3 × 2 ÷ 256」です。AV01とアドレスが重なるので、AV01は外してください。
+
+下のAVR用サンプルの写真はAV01とコイン電池です。AV06では写真の電源部分をAV06とJST PHコネクタ付き電池ボックス、乾電池2〜3本に置き換えます。
+
 * [バッテリ電圧読み取り](https://docs.leafony.com/examples/beginner/avr-mcu/basic/read_battery)
 
 ## ドキュメント
@@ -15041,15 +15113,21 @@ URL: https://docs.leafony.com/products/basic2/
 [](https://docs.leafony.com/products/basic2/basic_kit_2_large.jpg)
 
 ## 概要
-温度・湿度・明るさ・加速度を測定し、[BLE（省電力のBluetooth通信）](https://docs.leafony.com/terms/#ble)でデータを送信する小型のIoTセンサデバイスを作れます。コイン電池でも駆動でき、AVRとSTM32のマイコンリーフを入れ替えて、同じセンサを使ったプログラム開発を試せます。
 
-AVRマイコン（ATmega328P）、STM32マイコン（STM32L452REI6）、BLE、温湿度・照度・加速度センサを搭載したリーフと、マグネット付きプラスチックケースが含まれています。
+Basic Kit 2は、温度・湿度・照度・加速度を測り、[Bluetooth Low Energy（BLE）](https://docs.leafony.com/terms/#ble)で測定値を送る小型のIoT開発キットです。コイン電池で動作し、マグネット付きのプラスチックケースが付属します。
 
-購入時はAVR MCUで組み立てられており、各MCUにデモが書き込まれています。まずは組み立て済みのまま[出荷時のAVRデモ](https://docs.leafony.com/getting-started/basic/)を試してください。メモリや処理の余裕が必要になったら、付属のSTM32 MCUに交換できます。[STM32のデモ](https://docs.leafony.com/getting-started/basic2/)は、交換後にセンサ記録やBLE通信を試すための任意の手順です。
+## リーフの構成
 
-  画像を押すと、新しいタブで拡大表示します。
+Leafonyでは、機能ごとに分かれた小さな基板を「リーフ」と呼びます。出荷時の構成で測定と送信を担うのは、次の4枚です。
 
-[Basic Kit 2の紹介チラシを見る（A4・PDF）](https://docs.leafony.com/downloads/leafony-basic-kit-2-a4-ja.pdf)
+| リーフ | 役割 |
+| --- | --- |
+| AI01 4-Sensors | 温度・湿度・照度・加速度を測ります。 |
+| AP01 AVR MCU | ATmega328Pでセンサーを読み取り、データを処理します。 |
+| AC02 BLE Sugar | 測定値をスマートフォンやパソコンに送ります。 |
+| AV01 CR2032 | コイン電池から各リーフに電源を供給します。 |
+
+メモリや処理に余裕が必要なときは、AP01を付属のAP03 STM32 MCU（STM32L452REI6）に交換できます。センサー、通信、電源のリーフはそのまま使います。交換前に電源をすべて切ってください。
 
 ## 内容物
 
@@ -15057,8 +15135,10 @@ AVRマイコン（ATmega328P）、STM32マイコン（STM32L452REI6）、BLE、�
 
 ## 次のステップ
 
-- [出荷時のAVRデモを動かす](https://docs.leafony.com/getting-started/basic/)
-- [必要に応じてSTM32のデモを試す](https://docs.leafony.com/getting-started/basic2/)
+どちらのマイコンにもデモが書き込まれています。
+
+- [AVRで測定値を表示する](https://docs.leafony.com/getting-started/basic/) — 届いたときの構成で、書き込みなしで試せます。
+- [STM32で記録とBLE通信を試す](https://docs.leafony.com/getting-started/basic2/) — AP03に交換した後の手順です。
 - [自分のプログラムを書くための開発環境を選ぶ](https://docs.leafony.com/environment/)
 - [サンプルアプリ・応用例を見る](https://docs.leafony.com/examples/)
 

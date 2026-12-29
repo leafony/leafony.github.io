@@ -1,0 +1,188 @@
+.lf-source {
+  display: block;
+  margin: 10px 0 18px;
+  line-height: 1.5;
+}
+#lf-related {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+  opacity: 0.8;
+  font:
+    500 14px/1.5 system-ui,
+    sans-serif;
+}
+#lf-related::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+}
+#lf-related:hover,
+#lf-related:focus-visible {
+  opacity: 1;
+  color: var(--header-action, #07663e);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#lf-buy .lf-included {
+  margin: 0 0 16px;
+}
+#lf-buy .lf-included a {
+  color: #07663e;
+  text-decoration: underline;
+}
+#lf-buy footer a:first-child {
+  font-size: 13px;
+  color: #526960;
+  font-weight: 400;
+}
+#lf-buy {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(394px, calc(100vw - 20px));
+  max-width: calc(100vw - 20px);
+  max-height: calc(100dvh - 32px);
+  padding: 0 20px;
+  overscroll-behavior: contain;
+  border-radius: 16px;
+  background: #fff;
+  color: #203831;
+  border: 1px solid #dce7e0;
+  box-shadow: 0 14px 50px #132e2426;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+  color-scheme: light;
+}
+#lf-buy:not([open]) {
+  display: none;
+}
+#lf-buy::backdrop {
+  background: #051e141a;
+}
+#lf-buy header,
+#lf-buy section,
+#lf-buy section a,
+#lf-buy footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+#lf-buy header {
+  padding: 12px 0 10px;
+  font-size: 16px;
+}
+#lf-buy button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+}
+#lf-buy header button {
+  color: #3f5b50;
+  font-size: 25px;
+  width: 44px;
+  height: 44px;
+  margin-right: -9px;
+  background: none;
+  border-radius: 8px;
+}
+#lf-buy :focus-visible,
+#lf-related:focus-visible {
+  outline: 2px solid var(--header-action, #08734a);
+  outline-offset: 2px;
+}
+#lf-buy p {
+  font-size: 13px;
+  color: #546b61;
+  margin: -4px 0 14px;
+}
+#lf-buy section {
+  padding: 17px 0;
+  border-top: 1px solid #dfe7e3;
+  flex-wrap: wrap;
+}
+#lf-buy a {
+  color: inherit;
+  text-decoration: none;
+}
+#lf-buy section a {
+  justify-content: start;
+  font-size: 15px;
+  gap: 10px;
+  flex: 1 1 160px;
+}
+#lf-buy img {
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  flex: none;
+}
+#lf-buy small {
+  display: block;
+  color: #087044;
+  font-size: 12px;
+  margin-top: 4px;
+}
+#lf-buy a:hover small,
+#lf-buy footer a:hover {
+  text-decoration: underline;
+}
+#lf-buy section button {
+  border-radius: 9px;
+  background: #087743;
+  color: white;
+  min-height: 44px;
+  padding: 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  flex: 0 0 auto;
+}
+#lf-buy section button:hover {
+  background: #065c36;
+}
+#lf-buy button:disabled {
+  opacity: 0.65;
+}
+#lf-buy footer {
+  border-top: 1px solid #dfe7e3;
+  justify-content: space-between;
+  font-weight: 600;
+  color: #07663e;
+  font-size: 14px;
+}
+#lf-buy footer a {
+  padding: 15px 0;
+}
+@media (max-width: 520px) {
+  #lf-buy {
+    inset: auto 0 0;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 18px 18px 0 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    padding-inline: 16px;
+  }
+  #lf-buy section button {
+    flex: 1 0 106px;
+  }
+  #lf-buy section a {
+    flex-basis: 175px;
+  }
+}
+@media (max-width: 365px) {
+  #lf-buy section a {
+    flex-basis: 100%;
+  }
+}
