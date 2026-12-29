@@ -107,6 +107,7 @@
   details[open] summary:after{content:'−'}
   details p{margin:0 24px 8px 31px;white-space:pre-line;overflow-wrap:anywhere;color:#394a42;line-height:1.8;font-size:14px}
   details a{display:inline-block;margin:0 0 16px 31px;text-decoration:underline;text-underline-offset:4px}
+  details p a{display:inline;margin:0;font-size:inherit}
   footer{justify-content:space-between;gap:12px;padding:14px 26px calc(14px + env(safe-area-inset-bottom));background:#f6f9f7;border-top:1px solid #e0e9e3;flex:none}
   footer span{color:#5e7065;font-size:12px}
   .line{flex-wrap:wrap;gap:8px;margin-top:12px}
@@ -199,8 +200,21 @@
   }
   function display(item) {
     if (item.kind === 'faq') {
+      if (window.LeafonyFAQ) return window.LeafonyFAQ.result(item, root);
       const details = node('details');
       const summary = node('summary', item.title);
+      // In Docs search the short shipping answer is complete. Keep its policy link inline.
+      if (/^送料はいくら/.test(item.title) && item.answer.length <= 285) {
+        const [before, ...rest] = item.answer.split('配送ポリシー');
+        const answer = node('p', before.trimEnd());
+        if (rest.length) {
+          const policy = node('a', '配送ポリシー');
+          policy.href = 'https://shop.leafony.com/policies/shipping-policy';
+          answer.append(policy, rest.join('配送ポリシー').trimStart());
+        }
+        details.append(summary, answer);
+        return details;
+      }
       const link = node('a', '回答の詳細・関連リンク →');
       link.href = item.url;
       const snippet = item.answer.length > 285 ? item.answer.slice(0, 285) + '…' : item.answer;

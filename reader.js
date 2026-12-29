@@ -13,8 +13,8 @@
     notice.className = 'lf-source';
     notice.textContent = pages[code].ids.map((id) => products[id].title).join('・') + ' は発売予定です。';
     if (purchase) {
-      const title = purchase.querySelector('.leaf-purchase__title');
-      if (title) title.after(notice);
+      const planned = purchase.querySelector('.leaf-purchase__planned');
+      if (planned) planned.replaceChildren(notice);
       else purchase.prepend(notice);
     } else document.getElementById('用意するもの').after(notice);
     document.querySelector('.header-actions .shop-link')?.remove();
@@ -30,7 +30,9 @@
     ? '入手方法・価格を見る'
     : code === 'start'
       ? 'Basic Kit 2 の入手方法'
-      : ids.map(id => id.toUpperCase()).join('・') + ' の入手方法';
+      : code === 'assembly'
+        ? 'コネクタ・固定部品・スペーサーの入手方法'
+        : ids.map(id => id.toUpperCase()).join('・') + ' の入手方法';
   const slot = document.createElement('div');
   slot.className = 'lf-source';
   slot.append(trigger);
@@ -90,7 +92,14 @@
       '<a target="_top"><img width="64" height="64" alt=""><span><b></b><small>価格・在庫を見る</small></span></a><button type="button">カートに追加</button>';
     row.querySelector('img').src = product.image;
     row.querySelector('a').href = product.url;
-    row.querySelector('b').textContent = product.title;
+    const title = row.querySelector('b');
+    title.textContent = product.name || product.title;
+    if (product.salesUnit) {
+      const unit = document.createElement('span');
+      unit.className = 'lf-unit';
+      unit.textContent = product.salesUnit;
+      title.after(unit);
+    }
     const button = row.querySelector('button');
     button.dataset.add = id;
     button.setAttribute('aria-label', product.title + ' をカートに追加');
@@ -99,8 +108,9 @@
   }
   if (ids.length > 1 || code === 'env') {
     const info = document.createElement('p');
-    info.textContent =
-      ids.length > 1 ? 'それぞれ単品で追加できます。' : 'AI05はBasic Kit 2とは別売です。';
+    info.textContent = code === 'assembly'
+      ? '必要な部品を選んでください。ねじは別途ご用意ください。'
+      : ids.length > 1 ? 'それぞれ単品で追加できます。' : 'AI05はBasic Kit 2とは別売です。';
     list.before(info);
   }
 

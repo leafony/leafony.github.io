@@ -36,6 +36,10 @@
 #lf-buy .lf-included {
   margin: 0 0 16px;
 }
+#lf-buy .lf-included .leaf-purchase__kit {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
 #lf-buy .lf-included a {
   color: #07663e;
   text-decoration: underline;
@@ -122,6 +126,8 @@
   font-size: 15px;
   gap: 10px;
   flex: 1 1 160px;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 #lf-buy img {
   width: 54px;
@@ -134,6 +140,11 @@
   color: #087044;
   font-size: 12px;
   margin-top: 4px;
+}
+#lf-buy .lf-unit {
+  display: block;
+  font-size: 14px;
+  line-height: 1.5;
 }
 #lf-buy a:hover small,
 #lf-buy footer a:hover {
@@ -157,6 +168,7 @@
 }
 #lf-buy footer {
   border-top: 1px solid #dfe7e3;
+  flex-wrap: wrap;
   justify-content: space-between;
   font-weight: 600;
   color: #07663e;

@@ -15154,6 +15154,8 @@ URL: https://docs.leafony.com/products/cellular-lpwa-cat-m1/
 
 環境計測とセルラー通信を試すCellular LPWA Cat-M1 Kit。構成リーフ・付属品の内容物と、開発準備・技術資料を確認できます。
 
+このページの組み立て手順と温湿度の記録サンプルは **STM32版（AP03B）** 用です。RA4M1版では同じプログラムをそのまま使えません。[AP06のピン配置と書き込み手順](https://docs.leafony.com/leaf/processor/ap06/)をご覧ください。
+
 ## 概要
 
 温度・湿度・気圧・3軸加速度の計測と、携帯電話のLTE網を使うセルラー通信（Cat-M1）を試すための開発キットです。環境センサのAI05、プログラムを動かすSTM32マイコンのAP03B、太陽誘電製モジュールを搭載した通信リーフAC09を組み合わせています。
@@ -15164,7 +15166,7 @@ Cellular LPWAは、省電力のIoT機器向けに携帯電話網を利用する�
 
 [Cat-M1 Kit スタートガイド（解説動画付き）](https://docs.leafony.com/getting-started/cellular-lpwa-cat-m1/#start-guide-video)で、追加で必要なもの、組み立て順とサンプルの設定を確認してください。[Google スプレッドシートへの温湿度送信サンプル](https://docs.leafony.com/examples/advanced/stm32-mcu/stm32/ac09_google_sheets/)は本キットのAP03B＋AI05＋AC09を対象にしています。
 
-Wi-Fiが届かない場所での使い方は、[Leafony × 1NCEの温湿度記録の活用例](https://docs.leafony.com/cases/1nce/)をご覧ください。AP03B（STM32）構成を対象としており、Renesas RA4M1版キットではプログラムをそのまま使用できません。
+Wi-Fiが届かない場所での使い方は、[Leafony × 1NCEの温湿度記録の活用例](https://docs.leafony.com/cases/1nce/)をご覧ください。
 
 ## 動画で組み立てを見る
 

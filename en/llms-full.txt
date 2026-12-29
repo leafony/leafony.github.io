@@ -12925,6 +12925,8 @@ URL: https://docs.leafony.com/en/products/cellular-lpwa-cat-m1/
 
 Explore environmental sensing and cellular communication with the Cellular LPWA Cat-M1 Kit. Check its leaves, accessories, development preparation and documentation.
 
+The assembly instructions and temperature and humidity logging example on this page are for the **STM32 version (AP03B)**. The example will not run as written on the RA4M1 version. See the [AP06 pin assignments and programming instructions (Japanese)](https://docs.leafony.com/leaf/processor/ap06/).
+
 ## Overview
 
 This development kit combines temperature, humidity, pressure and 3-axis acceleration measurements with Cat-M1 cellular communication over mobile operators' LTE networks. It uses the AI05 environmental sensor leaf, the AP03B STM32 microcontroller leaf to run programs, and the AC09 communication leaf with a Taiyo Yuden module.
@@ -12935,7 +12937,7 @@ AV06 supplies power and accepts the included PH-connector battery holder for two
 
 Start with the [Cat-M1 Kit Start Guide and video](https://docs.leafony.com/en/getting-started/cellular-lpwa-cat-m1/#start-guide-video) to check additional items, assembly order and sample settings. The [Google Sheets temperature and humidity sample](https://docs.leafony.com/en/examples/advanced/stm32-mcu/stm32/ac09_google_sheets/) targets this kit's AP03B + AI05 + AC09 configuration.
 
-[See the Leafony × 1NCE example](https://docs.leafony.com/en/cases/1nce/) to explore temperature and humidity logging without Wi-Fi. It uses the AP03B (STM32) configuration; the program will not run as written on the Renesas RA4M1 kit.
+[See the Leafony × 1NCE example](https://docs.leafony.com/en/cases/1nce/) to explore temperature and humidity logging without Wi-Fi.
 
 ## Watch the assembly video
 
