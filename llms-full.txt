@@ -3777,7 +3777,7 @@ ESP32 MCUリーフが送るセンサデータを`Google Sheets`で表示する�
 （アプリ固有のURL）
 
 ```
-https://script.google.com/macros/s/AKfycbw-8Wx8Zf0alULuD3aLQdwnyVM8hSHAiDsrj49wA17ZqE7y-tP8/exec
+https://script.google.com/macros/s/REPLACE_WITH_DEPLOYMENT_ID/exec
 ```
 
 ## Google Sheetsの動作確認
@@ -3786,7 +3786,7 @@ https://script.google.com/macros/s/AKfycbw-8Wx8Zf0alULuD3aLQdwnyVM8hSHAiDsrj49wA
 2. アプリ固有のURLに、?UniqueID=Leafony_AP02-1&temperature=100&humidity=100&illumination=100を追加すると、以下の通りになります。
 
 ```
-https://script.google.com/macros/s/AKfycbw-8Wx8Zf0alULuD3aLQdwnyVM8hSHAiDsrj49wA17ZqE7y-tP8/exec?UniqueID=Leafony_AP02-1&temperature=100&humidity=100&illumination=100
+https://script.google.com/macros/s/REPLACE_WITH_DEPLOYMENT_ID/exec?UniqueID=Leafony_AP02-1&temperature=100&humidity=100&illumination=100
 ```
 
 3. 上記のURLをブラウザに貼り付け、アクセスすると、設定した`Google Sheets`にデータが書き込まれます。
@@ -4027,7 +4027,7 @@ const char* PASSWORD = "wifi_password";  // WiFi Password
 ```
 
  2. 先ほど作成したウェブアプリの情報を以下の定数に代入してください。
-    - アプリ固有のURLより：const char* KEY = `AKfycbxbxoqWzuN8Eztplnhf3ywC-0QpWc8utkIY1QLngj4fHJFRvZKh`
+    - アプリ固有のURLより：const char* KEY = `REPLACE_WITH_DEPLOYMENT_ID`
 
 ```
 const char* KEY = "google_scripts_key";
